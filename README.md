@@ -27,7 +27,7 @@ Other Python practical programs
 🚀 How to Run
 Clone this repository:
 bash
-git clone https://github.com/your-username/Python-3rd-Sem-Pratical.git
+git clone https://github.com/nirajkumarmodi74/Python-3rd-Sem-Pratical
 
 Open the project folder:
 bash
